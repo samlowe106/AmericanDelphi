@@ -1,0 +1,22 @@
+{
+    "Consumer price index" : {
+        "filename" : "CPALTT01USM657N.csv",
+        "url" : "https://fred.stlouisfed.org/series/CPALTT01USM657N"
+    },
+    "Inflation" : {
+        "filename" : "FPCPITOTLZGUSA.csv",
+        "url" : "https://fred.stlouisfed.org/series/FPCPITOTLZGUSA"
+    },
+    "Consumer confidence" : {
+        "filename" : "USACSCICP02STSAM.csv",
+        "url" : "https://fred.stlouisfed.org/series/USACSCICP02STSAM"
+    },
+    "Real disposable personal income per capita" : {
+        "filename" : "A229RX0",
+        "url" : "https://fred.stlouisfed.org/series/A229RX0"
+    },
+    "Presidential election results" : {
+        "filename" : "app",
+        "url" : "https://www.presidency.ucsb.edu/statistics/elections"
+    }
+}
